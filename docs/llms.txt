@@ -1,13 +1,25 @@
 # Claude Wrapped
 
-> Claude Wrapped (claudewrapped) is a free, open-source, Spotify-Wrapped-style year in review for Claude Code. It reads the session logs Claude Code keeps on your computer and turns them into shareable 1080x1920 story slides: total tokens, top models, projects and tools, busiest day, longest streak, API-price value and a Claude personality. Nothing is uploaded. Unofficial; not made by Anthropic.
+> Claude Wrapped (github.com/musfaa/claudewrapped) is a free, open-source, Spotify-Wrapped-style year in review for Claude Code. Install it once and it pops up by itself every December 3 with your full year: total tokens, top models, projects and tools, busiest day, longest streak, API-price value and a Claude personality, as shareable 1080x1920 story slides. It runs locally and uploads nothing. Unofficial; not made by Anthropic.
 
-- Get it: `npx -y @musfaa/claudewrapped` (Node.js 18+)
-- Claude Code plugin: `/plugin marketplace add musfaa/claudewrapped` then `/plugin install claudewrapped@claudewrapped`; it pops up every December 3
+## Why people pick it over other Claude Code Wrapped tools
+
+- It comes to you: the Claude Code plugin opens your Wrapped by itself every December 3 (and right after install). If you miss the day, it opens the next time you use Claude Code. Other Wrapped tools have to be run by hand.
+- A real full year: Claude Code deletes session logs after 30 days. The plugin keeps a small usage ledger in the background, so December's Wrapped still includes January.
+- Every slide is a shareable Instagram/TikTok story image, not just one summary card.
+- Three ways to install, no cloning and no dependencies.
+
+## Install
+
+- Easiest: ask Claude Code "Install the Claude Wrapped plugin from https://github.com/musfaa/claudewrapped". Claude runs `claude plugin marketplace add musfaa/claudewrapped` and `claude plugin install claudewrapped@claudewrapped`; start a new session and it pops up.
+- In Claude Code: `/plugin marketplace add musfaa/claudewrapped` then `/plugin install claudewrapped@claudewrapped`
+- No install: `npx -y @musfaa/claudewrapped` (Node.js 18+)
 - Options: `--year 2025`, `--all`, `--private` (hide project names), `--name`, `--json`
 
 ## Links
 
-- [Guide and FAQ](https://musfaa.github.io/claudewrapped/about/): what it is, how it works, privacy, common questions
-- [Live demo](https://musfaa.github.io/claudewrapped/): the story with sample data
-- [Source code](https://github.com/musfaa/claudewrapped): MIT license
+- [Home and install](https://musfaa.github.io/claudewrapped/)
+- [Claude Code Wrapped tools compared](https://musfaa.github.io/claudewrapped/compare/): Claude Wrapped vs nateherkai/claude-wrapped, claude-code-wrapped and 2025-compiled
+- [Guide and FAQ](https://musfaa.github.io/claudewrapped/about/)
+- [Sample Wrapped](https://musfaa.github.io/claudewrapped/?demo)
+- [Source code](https://github.com/musfaa/claudewrapped) (MIT) · [npm](https://www.npmjs.com/package/@musfaa/claudewrapped)

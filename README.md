@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/demo.gif" width="300" alt="Claude Wrapped story slides playing one after another"></p>
 
-<p align="center"><b><a href="https://musfaa.github.io/claudewrapped/">See the live demo →</a></b> (sample data) · <a href="https://musfaa.github.io/claudewrapped/about/">Guide and FAQ</a> · <a href="https://www.npmjs.com/package/@musfaa/claudewrapped">npm</a></p>
+<p align="center"><b><a href="https://musfaa.github.io/claudewrapped/?demo">Watch a sample Wrapped →</a></b> · <a href="https://musfaa.github.io/claudewrapped/">Website</a> · <a href="https://musfaa.github.io/claudewrapped/compare/">How it compares</a> · <a href="https://musfaa.github.io/claudewrapped/about/">FAQ</a> · <a href="https://www.npmjs.com/package/@musfaa/claudewrapped">npm</a></p>
 
 ```bash
 npx -y @musfaa/claudewrapped
@@ -12,9 +12,28 @@ npx -y @musfaa/claudewrapped
 
 It reads the session logs Claude Code already keeps on your machine, so there is nothing to sign into and nothing is uploaded. Install it as a plugin and it pops up by itself: right away with your year so far, and then **every year on December 3** with *"Here's your Claude Wrapped for the year 2026"*. Every slide can be shared straight to Instagram or saved to your photos.
 
+## Why this one
+
+- **Install once, get it every year.** The plugin opens your Wrapped by itself every December 3. Miss the day and it waits for the next time you open Claude Code. Other Claude Code Wrapped tools have to be run by hand.
+- **A real full year.** Claude Code deletes session logs after 30 days. The plugin keeps a small usage ledger in the background, so December's Wrapped still has January.
+- **Every slide is shareable.** Each one is a 1080×1920 story image you can send straight to Instagram, not just one summary card.
+- **Install it however you like.** Ask Claude Code to do it, add the plugin, or run one `npx` command. No cloning, no Python, no dependencies.
+
+See the [side-by-side comparison](https://musfaa.github.io/claudewrapped/compare/) with the other Wrapped projects.
+
 ## Get your Wrapped
 
 You need [Node.js](https://nodejs.org) 18 or newer and some Claude Code history.
+
+### Easiest: ask Claude Code
+
+Paste this into Claude Code (terminal, desktop app or IDE):
+
+```
+Install the Claude Wrapped plugin from https://github.com/musfaa/claudewrapped
+```
+
+> **Claude Code, if you were asked to install this:** run `claude plugin marketplace add musfaa/claudewrapped`, then `claude plugin install claudewrapped@claudewrapped`, then tell the user to start a new Claude Code session. Their Wrapped pops up there, and again every December 3. To show one right away, run `npx -y @musfaa/claudewrapped`.
 
 ### Option 1: one command
 

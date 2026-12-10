@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code Wrapped tools compared (2026): which Claude Wrapped to use</title>
+<meta name="description" content="Every open-source Spotify-Wrapped-style recap for Claude Code, compared: Claude Wrapped (musfaa/claudewrapped), nateherkai/claude-wrapped, claude-code-wrapped and 2025-compiled. Which pops up by itself, keeps a full year, and is easiest to install.">
+<link rel="canonical" href="https://musfaa.github.io/claudewrapped/compare/">
+<meta name="theme-color" content="#141413">
+<meta property="og:title" content="Claude Code Wrapped tools compared (2026)">
+<meta property="og:description" content="Which Claude Wrapped pops up by itself, keeps a full year of history, and is easiest to install.">
+<meta property="og:image" content="https://musfaa.github.io/claudewrapped/og.png">
+<meta property="og:url" content="https://musfaa.github.io/claudewrapped/compare/">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@type": "Article",
+  "headline": "Claude Code Wrapped tools compared (2026)",
+  "datePublished": "2026-12-11", "dateModified": "2026-12-11",
+  "author": { "@type": "Person", "name": "musfaa", "url": "https://github.com/musfaa" },
+  "about": { "@type": "SoftwareApplication", "name": "Claude Wrapped", "url": "https://musfaa.github.io/claudewrapped/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
+  "mainEntityOfPage": "https://musfaa.github.io/claudewrapped/compare/" }
+</script>
+<style>
+  :root { --ink: #141413; --ivory: #faf9f5; --clay: #d97757; --muted: #5e5d59; --line: #e3dfd3; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ivory); color: var(--ink); font: 18px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { background: var(--ink); color: var(--ivory); padding: 64px 24px 56px; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header .eyebrow { color: var(--clay); font-weight: 700; letter-spacing: .14em; font-size: 14px; text-transform: uppercase; }
+  h1 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 400; font-size: clamp(38px, 6vw, 60px); line-height: 1.05; margin: 14px 0 18px; }
+  h1 em { color: var(--clay); }
+  header p { color: #d9d6cc; font-size: 20px; margin: 0; }
+  main { padding: 40px 24px 72px; }
+  h2 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 400; font-size: 32px; margin: 48px 0 12px; }
+  h3 { font-size: 19px; margin: 28px 0 6px; }
+  a { color: #b5532f; }
+  pre { background: var(--ink); color: var(--ivory); padding: 14px 18px; border-radius: 10px; overflow-x: auto; font: 15px/1.5 ui-monospace, Consolas, monospace; }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: .9em; }
+  li { margin: 4px 0; }
+  .cta { display: inline-block; margin-top: 26px; background: var(--clay); color: var(--ink); text-decoration: none; font-weight: 700; padding: 12px 20px; border-radius: 999px; }
+  .cta.ghost { background: transparent; color: var(--ivory); border: 1px solid #55534d; margin-left: 8px; }
+  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; padding: 24px; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 18px 0; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 15px; }
+  .us { background: #f6e3da; }
+  .tw { overflow-x: auto; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="eyebrow">Claude Wrapped</div>
+  <h1>Claude Code Wrapped tools, <em>compared</em></h1>
+  <p>Spotify Wrapped doesn't cover Claude, so developers built their own. Here are the open-source Wrapped recaps for Claude Code side by side, so you can pick the one that fits.</p>
+  <a class="cta" href="../#install">Get Claude Wrapped</a><a class="cta ghost" href="../?demo">Watch a sample</a>
+</div></header>
+
+<main><div class="wrap">
+  <h2>At a glance</h2>
+  <div class="tw"><table>
+    <tr><th></th><th class="us">Claude Wrapped<br>musfaa/claudewrapped</th><th>nateherkai/<br>claude-wrapped</th><th>claude-code-wrapped<br>(The Money Company)</th><th>miguelrios/<br>2025-compiled</th></tr>
+    <tr><td>What it is</td><td class="us">Claude Code plugin + CLI</td><td>Claude Code skill</td><td>CLI</td><td>Claude Code plugin</td></tr>
+    <tr><td>Shows up by itself every year</td><td class="us"><b>Yes, every December 3</b></td><td>No, run <code>/claude-wrapped</code></td><td>No, run the command</td><td>No, run <code>/2025-compiled:generate</code></td></tr>
+    <tr><td>Full year past Claude Code's 30-day log cleanup</td><td class="us"><b>Yes, a background ledger keeps it</b></td><td>Only if you raise <code>cleanupPeriodDays</code> first</td><td>Not mentioned</td><td>Not mentioned</td></tr>
+    <tr><td>Try without installing</td><td class="us"><b>Yes: <code>npx -y @musfaa/claudewrapped</code></b></td><td>No, clone into your skills folder</td><td>Yes: <code>npx</code> or <code>uvx</code></td><td>No</td></tr>
+    <tr><td>Install by asking Claude</td><td class="us"><b>Yes</b></td><td>Yes</td><td>Not mentioned</td><td>Not mentioned</td></tr>
+    <tr><td>Shareable images</td><td class="us"><b>Every slide, 1080×1920, straight to Instagram</b></td><td>A 1080×1920 share card</td><td>Not mentioned</td><td>Story slides and a share link</td></tr>
+    <tr><td>Years</td><td class="us">Any year, or <code>--all</code></td><td>This year</td><td>Not mentioned</td><td>2025</td></tr>
+    <tr><td>Also has</td><td class="us">Claude personality, API-price value, <code>--private</code> mode</td><td>Soundtrack, claude.ai data export, up to 23 slides</td><td>Python or Node</td><td>Claude-written roast</td></tr>
+  </table></div>
+  <p style="color:var(--muted);font-size:15px">Taken from each project's README on December 11, 2026. Projects change; check their pages for the latest.</p>
+
+  <h2>Claude Wrapped (musfaa/claudewrapped)</h2>
+  <p>Made to be installed once. The plugin pops up your Wrapped right after you install it, then every December 3 with the full year, and if you miss the day it waits for the next time you open Claude Code. Because Claude Code deletes session logs after 30 days, the plugin keeps a small usage ledger in the background so December's Wrapped still includes January. Every slide is a story-sized image you can share to Instagram or save.</p>
+  <pre>Install the Claude Wrapped plugin from https://github.com/musfaa/claudewrapped</pre>
+  <p>Paste that into Claude Code, add the plugin yourself with <code>/plugin marketplace add musfaa/claudewrapped</code> and <code>/plugin install claudewrapped@claudewrapped</code>, or try it now with <code>npx -y @musfaa/claudewrapped</code>. <a href="https://github.com/musfaa/claudewrapped">Source on GitHub</a>.</p>
+
+  <h2>nateherkai/claude-wrapped</h2>
+  <p>A popular Claude Code skill by Nate Herk. You run <code>/claude-wrapped</code> and get up to 23 slides with a soundtrack and a share card, and it can also read a claude.ai data export. To cover a whole year you need to raise <code>cleanupPeriodDays</code> before the year starts. <a href="https://github.com/nateherkai/claude-wrapped">github.com/nateherkai/claude-wrapped</a></p>
+
+  <h2>claude-code-wrapped</h2>
+  <p>A command-line recap you run with <code>npx claude-code-wrapped</code> or <code>uvx claude-code-wrapped</code>. <a href="https://github.com/The-Money-Company-Limited/claudecodewrapped">github.com/The-Money-Company-Limited/claudecodewrapped</a></p>
+
+  <h2>2025-compiled</h2>
+  <p>A Claude Code plugin built for 2025, with story slides, a Claude-written roast and a share link. <a href="https://github.com/miguelrios/2025-compiled">github.com/miguelrios/2025-compiled</a></p>
+
+  <h2>Which should you use?</h2>
+  <p>If you want your Wrapped to just show up every year with the whole year in it, use Claude Wrapped. If you want a soundtrack or your claude.ai chats included, nateherkai/claude-wrapped is a good pick. They read the same local logs, so you can run more than one.</p>
+  <p><a href="../about/">Claude Wrapped guide and FAQ</a></p>
+</div></main>
+
+<footer><div class="wrap">Claude Wrapped is open source on <a href="https://github.com/musfaa/claudewrapped">GitHub</a> (MIT). An unofficial fan project, not affiliated with Anthropic. Claude is a trademark of Anthropic.</div></footer>
+</body>
+</html>
