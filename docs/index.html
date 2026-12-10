@@ -904,7 +904,15 @@ function drawSlide(ctx, s) {
   // brand mark, like a story's header, and a footer for whoever sees the post
   drawSpark(ctx, 4 * CQW + 2.2 * CQW, 4.6 * CQH, 4.4 * CQW, s.bar || s.fg);
   ctx.fillStyle = s.fg; ctx.font = `600 ${3.1 * CQW}px ${FONT.sans}`; ctx.fillText(`Claude Wrapped ${D.label === 'All time' ? '' : D.label}`.trim(), 10 * CQW, 4.6 * CQH + 1.1 * CQW);
-  ctx.globalAlpha = 0.55; ctx.font = `500 ${2.5 * CQW}px ${FONT.sans}`; ctx.textAlign = 'right'; ctx.fillText('github.com/musfaa/claudewrapped', W - 4 * CQW, H - 3 * CQH); ctx.textAlign = 'left'; ctx.globalAlpha = 1;
+  // the repo link sits on a pill of the slide's own colour, so a spark or circle behind it can't hide it
+  const url = 'github.com/musfaa/claudewrapped', ux = W - 4 * CQW, uy = H - 3 * CQH;
+  ctx.font = `500 ${2.5 * CQW}px ${FONT.sans}`;
+  const uw = ctx.measureText(url).width, ph = 2.5 * CQW, px = 1.6 * CQW, py = 0.9 * CQW;
+  ctx.fillStyle = s.bgGrad ? s.bgGrad[2] : s.bg;
+  ctx.beginPath();
+  if (ctx.roundRect) ctx.roundRect(ux - uw - px, uy - ph - py + 0.4 * CQW, uw + 2 * px, ph + 2 * py, ph); else ctx.rect(ux - uw - px, uy - ph - py + 0.4 * CQW, uw + 2 * px, ph + 2 * py);
+  ctx.fill();
+  ctx.fillStyle = s.fg; ctx.globalAlpha = 0.7; ctx.textAlign = 'right'; ctx.fillText(url, ux, uy); ctx.textAlign = 'left'; ctx.globalAlpha = 1;
 }
 function fitText(ctx, text, maxW, size, weight, family) {
   let s = size;
